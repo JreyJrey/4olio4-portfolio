@@ -1,22 +1,122 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="description" content="Jordan Reynolds, 4OLIO4. A case study in building an enterprise knowledge and workflow platform."><title>4OLIO4 | Company Brain</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="Jordan Reynolds, 4OLIO4. A case study on permission-aware search and workflow automation.">
+<title>Company Brain | Jordan Reynolds, 4OLIO4</title>
+<!-- Arrow Down Right icon from Lucide (https://lucide.dev/icons/arrow-down-right).
+ISC License. Copyright (c) 2026 Lucide Icons and Contributors.
+Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and this permission notice appear in all copies.
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+This icon derives from Feather. MIT License, Copyright (c) 2013–2022 Cole Bemis.
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+-->
 <style>
-:root{color-scheme:dark;--bg:#111613;--card:#191f1b;--ink:#f0f0e7;--muted:#bec8bc;--accent:#d7fa8a;--line:#3a453a;--w:1080px}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 system-ui,sans-serif}a{color:inherit}a:focus-visible{outline:3px solid var(--accent);outline-offset:5px}.wrap{width:min(var(--w),calc(100% - 44px));margin:auto}header{border-bottom:1px solid var(--line)}nav{display:flex;align-items:center;gap:20px;justify-content:space-between;min-height:67px}.brand{font-weight:850;color:var(--accent);letter-spacing:.14em}.navlinks{display:flex;flex-wrap:wrap;gap:16px;font-size:.9rem}nav a{text-decoration:none}nav a:hover{text-decoration:underline}.hero{padding:clamp(56px,9vw,119px) 0 58px}.label{font:700 .83rem/1.4 ui-monospace,monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--accent)}h1,h2,h3,p{margin:0 0 .7em}h1{font-size:clamp(3.3rem,9vw,7.3rem);line-height:.95;letter-spacing:-.078em;margin:.21em 0 .26em}h2{font-size:clamp(2rem,5.3vw,3.8rem);line-height:1.04;letter-spacing:-.045em}h3{font-size:1.3rem;line-height:1.3}.lead{max-width:690px;color:var(--muted);font-size:clamp(1.12rem,2.8vw,1.42rem)}.byline{margin-top:30px;border-top:1px solid var(--line);padding-top:15px;color:var(--muted);font-size:.94rem}.byline strong{color:var(--ink)}section{border-top:1px solid var(--line);padding:clamp(44px,7vw,80px) 0}section>.label{margin-bottom:15px}.grid,.pipeline{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:25px}.box{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:24px}.box p,.box li,.caption,.prose{color:var(--muted)}.box p:last-child{margin-bottom:0}.accent{color:var(--accent)}.sources{border-left:3px solid var(--accent);padding:5px 0 5px 15px;margin-top:24px}.steps{margin:14px 0 0;padding:0;list-style:none;counter-reset:items}.steps li{position:relative;border-top:1px solid var(--line);padding:10px 0 10px 37px;counter-increment:items}.steps li::before{position:absolute;left:0;content:counter(items,decimal-leading-zero);color:var(--accent);font:600 .8rem/2 ui-monospace,monospace}.proof{border:1px solid var(--line);border-radius:15px;margin-top:24px;padding:25px;background:#202a20}.proof strong{color:var(--accent)}.prose{max-width:735px}.caption{font-size:.92rem;margin-top:16px}footer{border-top:1px solid var(--line);padding:23px 0 35px;font-size:.92rem;color:var(--muted)}@media(max-width:650px){.grid,.pipeline{grid-template-columns:1fr}.wrap{width:calc(100% - 32px)}.navlinks{gap:10px}.box{padding:19px}}
-.mock{margin:30px 0 0;background:#151b16;border:1px solid var(--line);border-radius:16px;overflow:hidden}.mockbar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:14px 20px;border-bottom:1px solid var(--line);font-weight:700}.mockbar span{color:var(--accent)}.mockbody{display:grid;grid-template-columns:1fr 1.1fr;gap:0}.mockmap{min-height:215px;display:grid;place-items:center;background:#1c251c;padding:15px}.mockmap svg{width:min(100%,290px);height:auto}.mocktable{padding:15px 20px}.mocktable table{width:100%;border-collapse:collapse;text-align:left;font-size:.88rem}.mocktable th,.mocktable td{border-bottom:1px solid var(--line);padding:9px 8px 9px 0}.mocktable th{color:var(--muted)}.mock .caption{margin:0;padding:13px 20px;border-top:1px solid var(--line)}@media(max-width:650px){.mockbody{grid-template-columns:1fr}.mockmap{min-height:150px}}</style></head><body>
-<header><nav class="wrap" aria-label="Portfolio"><span class="brand">4OLIO4</span><div class="navlinks"><a href="#architecture">Architecture</a><a href="#workflows">Workflows</a><a href="#impact">Impact</a><a href="#training">Training</a></div></nav></header>
-<main class="wrap">
-<div class="hero"><p class="label">Jordan Reynolds / software &amp; automation</p><h1>Company Brain</h1><p class="lead">I started Visual Brain as the sole engineer in January 2026. I now lead the four-person engineering team that built it into an enterprise knowledge platform and application suite. Seven application groups organize distinct tools for sales, content production, client success, post-production, and other team workflows.</p><p class="byline"><strong>My role:</strong> founding engineer and hands-on engineering lead. I designed the initial architecture and led implementation as three engineers joined in June, August, and September 2026. My work also includes workflow automation, reporting, and client training.</p></div>
-<section id="architecture"><p class="label">The knowledge layer</p><h2>The right context, in the right place.</h2><p class="prose">A media company’s work was spread across inboxes, chats, meetings, calendars, and business apps. I built separate spaces for individual and departmental knowledge, with ingestion rules that determine what belongs in each one. The home page groups related applications; most cards inside each group open a full application, such as Market Picker, e-signing, or the editor queue.</p><p class="prose"><strong>Brain Assistant:</strong> I built an assistant that lets people ask questions across connected work sources. The backend scopes retrieval to information the signed-in user is permitted to access. The assistant makes that information easier to find without broadening who can see it.</p>
-<div class="grid"><article class="box"><h3 class="accent">Employee brains</h3><p>An employee can connect approved sources to their own searchable workspace. Their activity isn’t automatically routed into a shared department brain.</p></article><article class="box"><h3 class="accent">Department brains</h3><p>Teams have shared knowledge spaces fed by their own sources. Scheduled ingestion filters noise and sensitive material before storage, including personal or HR-sensitive material that shouldn’t be shared.</p></article></div>
-<p class="prose sources"><strong>Connected workflows:</strong> Gmail, Slack, Zoom, calendars, and Podio.</p></section>
-<section id="workflows"><p class="label">The work layer</p><h2>Two pipelines, from start to finish.</h2>
-<div class="pipeline"><article class="box"><h3>Sales and fulfillment</h3><ol class="steps"><li>Compare markets with Market Picker.</li><li>Source and organize leads in the Sales Lead Engine.</li><li>Prepare and run email campaigns with mail merge.</li><li>Send agreements for electronic signature.</li><li>Hand off signed deals to payment workflows.</li></ol></article><article class="box"><h3>Content production</h3><ol class="steps"><li>Turn topics into production briefs.</li><li>Prepare scripts and content drafts.</li><li>Shape channel-specific output for YouTube and Skool.</li></ol><p class="caption">Our work also covered Meta ads automation, customer-retention workflows, and finance reporting and analysis.</p></article></div>
-<figure class="mock" aria-labelledby="market-example"><div class="mockbar" id="market-example">Market Picker <span>Illustration · sample data</span></div><div class="mockbody"><div class="mockmap"><svg viewBox="0 0 320 164" role="img" aria-label="Abstract market map with three sample locations"><rect width="320" height="164" rx="10" fill="#212c22"/><g fill="none" stroke="#415544" stroke-width="2"><path d="M0 46L72 58 115 30 223 40 320 17M0 112L103 104 150 123 230 91 320 112M61 0L73 58 59 164M183 0L188 74 157 164M262 0L258 74 269 164M0 80L141 78 207 62 320 65"/><path d="M5 144L78 133 119 143 193 125 240 136 318 141" stroke-dasharray="4 5"/></g><g stroke="#111613" stroke-width="3"><circle cx="73" cy="58" r="10" fill="#d7fa8a"/><circle cx="187" cy="74" r="9" fill="#9fb665"/><circle cx="254" cy="95" r="9" fill="#adb7af"/></g></svg></div><div class="mocktable"><table><thead><tr><th>Sample market</th><th>Signal</th><th>Next step</th></tr></thead><tbody><tr><td>North</td><td>Strong</td><td>Plan outreach</td></tr><tr><td>Central</td><td>Low</td><td>Deprioritize</td></tr><tr><td>South</td><td>Missing data</td><td>Verify inputs</td></tr></tbody></table></div></div><figcaption class="caption">Concept mockup, not a live Company Brain screenshot. All data is fictional.</figcaption></figure><div class="proof"><h3><strong>One product decision:</strong> Make missing data visible.</h3><p class="prose">Market Picker distinguishes an incomplete market record from a low score. That keeps the two cases from looking equivalent and gives the team a clearer next step when planning where to run an event.</p></div></section>
-<section id="impact"><p class="label">Business impact</p><h2>What the applications replace.</h2><div class="grid">
-<article class="box"><h3>Sales and collections</h3><p><strong>Before:</strong> spreadsheet market research, manual lead lists, one-off emails, and PDFs chased over email.</p><p><strong>Value:</strong> less time preparing outreach, fewer dropped handoffs, and a shorter path to signature and payment. The same pattern fits teams that sell services and invoice customers.</p></article>
-<article class="box"><h3>Content production</h3><p><strong>Before:</strong> separate briefs, drafts, review threads, and publishing queues.</p><p><strong>Value:</strong> less coordination and rework per approved asset. A small team can start with one channel, one template, and one reviewer.</p></article>
-<article class="box"><h3>Knowledge and client success</h3><p><strong>Before:</strong> looking up the same answer in several places and relying on someone to remember the next follow-up.</p><p><strong>Value:</strong> faster answers and fewer missed handoffs. The same approach fits support, onboarding, and renewals.</p></article>
-<article class="box"><h3>Reporting and finance</h3><p><strong>Before:</strong> manually assembling and reconciling recurring reports.</p><p><strong>Value:</strong> less preparation time and more time investigating exceptions. Start with a report the business already produces every week.</p></article></div>
-<p class="caption">These are the processes and outcomes to measure. No quantified savings, revenue gains, or client volumes are claimed.</p></section>
-<section id="next"><p class="label">What I’m building next</p><h2>Personalization beyond the pilot.</h2><p class="prose">I’m building webinar automation rooms. I’m also planning a client avatar builder and a content builder that would use those avatars to create personalized content for each client. The goal is to design for thousands of clients; that scale has not yet been reached or validated.</p></section><section id="training"><p class="label">Putting AI to work</p><h2>Start small enough to measure.</h2><p class="prose">I’ve led small AI workshops for clients. With a local business, I’d pick one workflow that costs staff time every week, build it alongside the people who run it, and leave them with a clear review step, a short guide, and a way to measure whether it saves time.</p></section>
-</main><footer><div class="wrap">Jordan Reynolds · 4OLIO4<br>Portfolio case study. No customer or employee data, internal screenshots, or source code are included.</div></footer></body></html>
+:root{color-scheme:light;--paper:#f6f3eb;--ink:#22231f;--muted:#59605a;--line:#c5c0b3;--red:#a23421;--signal:#d15638;--pale:#e9e4d7;--olive:#454c38;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--mono:ui-monospace,"Courier New",monospace}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.65 var(--sans)}a{color:inherit;text-underline-offset:.23em}a:hover{color:var(--red)}a:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:4px}.wrap{width:min(1150px,calc(100% - 2 * clamp(18px,5vw,72px)));margin-inline:auto}.skip{position:absolute;left:1rem;top:1rem;transform:translateY(-180%);padding:10px;background:var(--paper);z-index:1}.skip:focus{transform:none}.micro{font:600 .73rem/1.5 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}.mast{display:flex;align-items:center;gap:24px;min-height:76px;border-bottom:1px solid var(--ink);justify-content:space-between}.brand{font:850 1.42rem/1 var(--sans);letter-spacing:-.085em;text-decoration:none}.brand span{color:var(--red)}.mast nav{display:flex;gap:clamp(14px,3vw,38px);flex-wrap:wrap;justify-content:flex-end}.mast nav a{font-size:.8rem;font-weight:650;text-decoration:none}.mast nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,7vw,100px);align-items:center;padding:clamp(33px,7vw,97px) 0 26px}.hero h1{font:400 clamp(4.05rem,8.25vw,8rem)/.83 var(--serif);letter-spacing:-.083em;margin:24px 0 25px}.hero h1 span{display:block;font-style:italic;color:var(--red)}.dek{max-width:32rem;font-size:clamp(1.04rem,1.5vw,1.2rem);line-height:1.63;margin:0 0 18px}.by{font-size:.83rem;color:var(--muted);margin:0}.poster{margin:0;min-width:0}.poster svg{width:100%;height:auto;display:block}.poster figcaption,.demo figcaption{font-size:.78rem;color:var(--muted);padding-top:10px;line-height:1.45}.jump{display:inline-flex;align-items:center;gap:9px;margin-top:26px;font-weight:700;font-size:.85rem}.jump svg{width:18px;height:18px}.facts{display:grid;grid-template-columns:1fr 1fr 1.3fr;border-block:1px solid var(--ink);margin:25px 0 0}.facts div{padding:15px 18px;border-right:1px solid var(--line)}.facts div:first-child{padding-left:0}.facts div:last-child{border:0}.facts dt{margin-bottom:4px}.facts dd{margin:0;font-size:.95rem}
+.chapter{display:grid;grid-template-columns:minmax(112px,1fr) minmax(0,5fr);gap:clamp(15px,4vw,62px);padding:clamp(35px,6.9vw,86px) 0;border-bottom:1px solid var(--line);scroll-margin-top:.5rem}.rail{margin-top:.48rem;color:var(--red)}.rail span{display:block;color:var(--muted);margin-top:.5rem}h2,h3,p{margin-top:0}h2{font:400 clamp(2.05rem,4.7vw,4.45rem)/1.03 var(--serif);letter-spacing:-.061em;margin-bottom:20px}h3{font:500 1.38rem/1.2 var(--serif);letter-spacing:-.025em;margin-bottom:8px}.copy{max-width:68ch}.standout{border-left:3px solid var(--red);padding:3px 0 3px 16px;margin:22px 0;color:var(--olive)}.pair{display:grid;grid-template-columns:1fr 1fr;gap:25px;margin:26px 0 0}.pair>div{border-top:1px solid var(--line);padding-top:12px}.pair p,.pair ol{font-size:.93rem}.pair ol{padding-left:1.22rem;margin-bottom:0}.pair li+li{margin-top:4px}
+.demo{margin:28px 0 0}.demo-frame{border:1px solid var(--ink);background:#faf8f2}.demo-head{display:flex;padding:9px 14px;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid var(--line);font-size:.78rem}.demo-head strong{font-size:.89rem}.demo-body{display:grid;grid-template-columns:1.05fr 1fr}.map{background:#e5e5d1;padding:10px;min-width:0;align-content:center;display:grid}.map svg{display:block;width:100%;height:auto}.market{padding:8px 12px;align-content:center;min-width:0}.market table{width:100%;border-collapse:collapse;text-align:left;font-size:.77rem}.market th,.market td{padding:7px 4px;border-bottom:1px solid var(--line)}.market th{color:var(--muted);font-size:.68rem}.market tbody tr:last-child td{border:0}.market td:first-child{font-weight:650}.market td:nth-child(2){color:var(--olive)}.market tbody tr:last-child td:nth-child(2){color:var(--red)}
+.index{margin:25px 0 15px;padding:0;list-style:none;border-top:1px solid var(--ink)}.index li{display:grid;grid-template-columns:1fr 1.55fr;gap:20px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line)}.index h3,.index p{margin:0}.index p{font-size:.9rem}.note{font-size:.79rem;color:var(--muted)}footer{padding:22px 0 54px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.8rem;color:var(--muted)}
+@media(max-width:820px){.hero{gap:28px}.hero h1{font-size:clamp(3.85rem,9.9vw,6.25rem)}.chapter{grid-template-columns:95px minmax(0,1fr)}}
+@media(max-width:630px){.mast{min-height:59px;gap:10px}.mast nav{gap:12px}.hero{grid-template-columns:1fr;gap:26px;padding:32px 0 12px}.hero h1{font-size:clamp(3.75rem,14vw,5.7rem);margin:17px 0 23px}.jump{margin-top:16px}.poster{max-width:440px}.facts{grid-template-columns:1fr 1fr;margin-top:18px}.facts div{padding:9px 9px}.facts div:nth-child(2){border:0}.facts div:last-child{grid-column:1/-1;padding-left:0;border-top:1px solid var(--line)}.facts dd{font-size:.83rem}.chapter{grid-template-columns:1fr;gap:9px}.rail span{display:inline;margin-left:6px}.pair{gap:16px}.demo-body{grid-template-columns:1fr}.map{padding:12px}.map svg{max-height:155px}.index li{grid-template-columns:1fr;gap:5px}.foot a{white-space:nowrap}}
+@media(max-width:365px){.pair{grid-template-columns:1fr}.mast nav{gap:8px}.mast nav a{font-size:.72rem}}
+@media print{.mast nav,.skip,.jump,.foot>a{display:none}body{background:white}.wrap{width:100%}.chapter{break-inside:avoid}.poster svg{max-height:270px}}
+</style>
+</head>
+<body id="top">
+<a href="#main" class="skip">Skip to the case study</a>
+<header class="mast wrap"><a class="brand" href="#top" aria-label="4OLIO4, back to top">4OL<span>IO</span>4</a><nav aria-label="Case study"><a href="#architecture">System</a><a href="#workflows">Workflows</a><a href="#impact">Impact</a></nav></header>
+<main id="main" class="wrap">
+<div class="hero">
+<div>
+<p class="micro">Case study 01 / Internal software</p>
+<h1>Company <span>Brain.</span></h1>
+<p class="dek">People were looking for answers across inboxes, chats, meetings, and business apps. I started Visual Brain to give them one place to look without giving everyone the same access.</p>
+<p class="by">Jordan Reynolds · Founding engineer and engineering lead</p>
+<a class="jump" href="#architecture">See how it works <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></svg></a>
+</div>
+<figure class="poster">
+<svg viewBox="0 0 520 418" role="img" aria-labelledby="poster-title poster-desc">
+<title id="poster-title">A question travels through a permission gate</title><desc id="poster-desc">An original diagram with three lines representing connected work sources. The permitted line continues to the answer; two stop at the permission gate.</desc>
+<rect width="520" height="418" fill="#d15638"/>
+<path d="M24 63h472M24 349h472" fill="none" stroke="#241f19" stroke-width="1"/>
+<g fill="#241f19" font-family="monospace" font-size="12" letter-spacing="1.5"><text x="25" y="39">4OLIO4 / SYSTEM STUDY</text><text x="444" y="39">01 / 02</text><text x="25" y="378">INPUT</text><text x="232" y="378">ACCESS</text><text x="440" y="378">REPLY</text></g>
+<g fill="none" stroke="#2c211a" stroke-width="2">
+<path d="M25 142h54c54 0 65 62 109 62h42" stroke-dasharray="5 6"/>
+<path d="M25 270h54c54 0 65-45 109-45h41" stroke-dasharray="5 6"/>
+<path d="M25 207h215m33 0h161" stroke-width="3"/>
+<circle cx="25" cy="142" r="5" fill="#d15638"/><circle cx="25" cy="270" r="5" fill="#d15638"/><circle cx="25" cy="207" r="6" fill="#f6f3eb"/>
+<rect x="238" y="108" width="38" height="197" rx="19" fill="#2c211a"/>
+<circle cx="257" cy="207" r="8" fill="#f6f3eb"/>
+<circle cx="450" cy="207" r="26" fill="#f6f3eb"/>
+<path d="M443 207l5 5 9-11"/>
+</g>
+<g fill="#2c211a" font-family="Georgia, serif" font-size="19"><text x="26" y="108">Many sources.</text><text x="338" y="298">One scoped answer.</text></g>
+</svg>
+<figcaption>Fig. 01. Brain Assistant resolves access before retrieving information for an answer. Concept diagram.</figcaption>
+</figure>
+</div>
+<dl class="facts">
+<div><dt class="micro">Started</dt><dd>January 2026 · solo build</dd></div>
+<div><dt class="micro">Team now</dt><dd>Four engineers</dd></div>
+<div><dt class="micro">Scope</dt><dd>Seven groups of internal applications</dd></div>
+</dl>
+
+<section class="chapter" id="architecture">
+<p class="rail micro">01 <span>Architecture</span></p>
+<div><h2>One assistant. Different access.</h2>
+<p class="copy">I built Brain Assistant so staff could ask questions across their connected work sources. The backend checks what the signed-in person can access before retrieving data. The answer isn’t a way around those permissions.</p>
+<div class="standout copy">The hard part wasn’t the chat box. It was deciding what the assistant should be allowed to look up.</div>
+<div class="pair">
+<div><h3>Employee workspaces</h3><p>Staff can search the approved sources they connect. Personal activity doesn’t automatically become department knowledge.</p></div>
+<div><h3>Department workspaces</h3><p>Teams have shared knowledge spaces. Scheduled ingestion filters out material that doesn’t belong there, including personal and HR-sensitive information.</p></div>
+</div>
+<p class="note">Connected sources include Gmail, Slack, Zoom, calendars, and Podio.</p>
+</div></section>
+
+<section class="chapter" id="workflows">
+<p class="rail micro">02 <span>Workflows</span></p>
+<div><h2>From market research to a signed deal.</h2>
+<p class="copy">The business development team picked markets and answered leads one at a time. We linked the steps around that work so the team doesn’t have to start over at each handoff. Automated lead replies are part of the rollout, not a finished result.</p>
+<div class="pair">
+<div><h3>Sales and fulfillment</h3><ol><li>Compare markets in Market Picker.</li><li>Source and organize leads.</li><li>Prepare outreach and mail merge.</li><li>Send agreements for e-signature.</li><li>Hand off signed deals to payments.</li></ol></div>
+<div><h3>Content production</h3><ol><li>Turn topics into production briefs.</li><li>Prepare scripts and drafts for review.</li><li>Adapt the output for YouTube and Skool.</li></ol></div>
+</div>
+<figure class="demo"><div class="demo-frame">
+<div class="demo-head"><strong>Market Picker</strong><span class="micro">Fictional data</span></div>
+<div class="demo-body">
+<div class="map"><svg viewBox="0 0 310 151" role="img" aria-label="Illustrated map with fictional north, central, and south markets">
+<path d="M0 38 55 54 94 27l51 12 52-22 113 19M0 103l54 12 59-18 66 16 59-24 72 12M32 0l23 54-7 97M166 0l-21 39 11 49-13 63M253 0l-9 52 21 46-13 53M0 77l88-3 65 14 78-38 79 12" fill="none" stroke="#a1a38b" stroke-width="1.3"/>
+<g font-family="monospace" font-size="11" font-weight="700" fill="#22231f"><text x="67" y="54">N</text><text x="170" y="86">C</text><text x="267" y="117">S</text></g>
+<g stroke="#f6f3eb" stroke-width="2"><circle cx="55" cy="54" r="7" fill="#a23421"/><circle cx="156" cy="86" r="7" fill="#454c38"/><circle cx="253" cy="116" r="7" fill="#737865"/></g></svg></div>
+<div class="market"><table aria-label="Three fictional market records"><thead><tr><th>Market</th><th>Signal</th><th>Next step</th></tr></thead><tbody><tr><td>North</td><td>Strong</td><td>Plan outreach</td></tr><tr><td>Central</td><td>Low</td><td>Deprioritize</td></tr><tr><td>South</td><td>Missing data</td><td>Verify inputs</td></tr></tbody></table></div>
+</div></div><figcaption>Fig. 02. An incomplete record isn’t a low score. The app shows which markets need more research rather than ranking them as poor prospects. Mockup, not a production screenshot.</figcaption></figure>
+</div></section>
+
+<section class="chapter" id="impact">
+<p class="rail micro">03 <span>Business impact</span></p>
+<div><h2>What the tools replace.</h2>
+<p class="copy">The goal is to serve more clients without adding manual work at the same rate. That means removing duplicate steps, not just adding another app.</p>
+<ul class="index">
+<li><h3>Sales and collections</h3><p>Replace spreadsheet research, one-off outreach, and chasing PDF signatures. Track time to prepare a lead list and time to signature.</p></li>
+<li><h3>Client success</h3><p>Replace searching across disconnected records for the same answer. Track response time and follow-ups that still need human handling.</p></li>
+<li><h3>Content and marketing</h3><p>Bring briefs, drafts, and reviews into one workflow. We also built Meta ads automation. Track staff time per approved asset.</p></li>
+<li><h3>Finance</h3><p>Replace repetitive report assembly and leave more time to investigate exceptions. Track preparation time per reporting cycle.</p></li>
+</ul>
+<p class="note">These are measures to track, not claims of quantified savings.</p>
+</div></section>
+
+<section class="chapter" id="training">
+<p class="rail micro">04 <span>Teaching</span></p>
+<div><h2>One workshop, one real workflow.</h2>
+<p class="copy">I’ve led small AI workshops for clients. I start with a job somebody already does every week and build alongside the person who does it. The goal is to leave them with something they can run and check without me.</p>
+<p class="note">In development: webinar automation rooms. Planned: client avatars and personalized content tooling. Target scale has not been validated.</p>
+</div></section>
+</main>
+<footer class="wrap"><div class="foot"><span>Jordan Reynolds / 4OLIO4</span><span>Public case study · No internal screens, records, or source code.</span><a href="#top">Back to top ↑</a></div></footer>
+</body></html>
