@@ -30,17 +30,18 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 @media(max-width:630px){.journey li{grid-template-columns:1.7rem minmax(0,1fr);gap:3px 8px}.journey li p{grid-column:2}.scopes{grid-template-columns:1fr;gap:4px}.scopes p{margin-bottom:8px}}
 .brain-print{position:relative}.brain-print canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.motion-note{display:none}.brain-print[data-active] [data-still-dots]{visibility:hidden}.brain-print[data-ready]+figcaption .motion-note{display:inline}
 @media(prefers-reduced-motion:reduce),(hover:none),(pointer:coarse){.brain-print[data-active] [data-still-dots]{visibility:visible}.brain-print canvas,.motion-note,.brain-print[data-ready]+figcaption .motion-note{display:none!important}}
+.story{margin:28px 0 18px;background:#efeadd;border-block:1px solid var(--line);padding:clamp(12px,3vw,24px)}.story figcaption{color:var(--red);margin-bottom:7px}.story h3{font-size:clamp(1.25rem,2.8vw,1.85rem);margin-bottom:14px}.story-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.story button{font:inherit;cursor:pointer;color:var(--ink)}.story-steps button{border:0;border-top:2px solid var(--line);padding:7px 4px;text-align:left;background:none;min-height:55px;font-weight:650;font-size:.79rem;line-height:1.26}.story-steps button:hover{background:#f6f3eb}.story-steps button[aria-pressed=true]{border-color:var(--red);color:var(--red)}.step-no{display:block;font:.68rem/1.4 var(--mono);margin-bottom:3px}.story-detail{display:grid;grid-template-columns:1fr auto;gap:10px 18px;align-items:center;padding:9px 0 0;border-top:1px solid var(--line)}.story-detail p{font-size:.93rem;margin:0;min-height:3em}.story .next-step{white-space:nowrap;padding:6px 9px;border:1px solid var(--red);background:transparent;color:var(--red);font-size:.79rem;font-weight:650}.story button:focus-visible{outline:3px solid var(--red);outline-offset:2px}.catalog-link{padding:.7rem .9rem;display:inline-block;border:1px solid var(--ink);font-weight:650;font-size:.86rem;margin:8px 0 0}.story-fallback{padding-left:1.3rem;font-size:.9rem}.story-fallback li+li{margin-top:4px}@media(max-width:540px){.story-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 8px}.story-steps button{min-height:49px}.story-detail{grid-template-columns:1fr}.story-detail .next-step{justify-self:start}.story-detail p{min-height:0}}
 </style>
 </head>
 <body id="top">
 <a href="#main" class="skip">Skip to the case study</a>
-<header class="mast wrap"><a class="brand" href="#top" aria-label="4OLIO4, back to top">4OL<span>IO</span>4</a><nav aria-label="Case study"><a href="#architecture">System</a><a href="#workflows">Workflows</a><a href="#impact">App index</a></nav></header>
+<header class="mast wrap"><a class="brand" href="#top" aria-label="4OLIO4, back to top">4OL<span>IO</span>4</a><nav aria-label="Case study"><a href="#architecture">System</a><a href="#workflows">Workflows</a><a href="catalog.html">App catalog</a></nav></header>
 <main id="main" class="wrap">
 <div class="hero">
 <div>
 <p class="micro">Case study 01 / Internal software</p>
 <h1>Company <span>Brain.</span></h1>
-<p class="dek">People were looking for answers across inboxes, chats, meetings, and business apps. I started Visual Brain to give them one place to look without giving everyone the same access.</p>
+<p class="dek">People were looking for answers across inboxes, chats, meetings, and business apps. I started Visual Brain to give people one place to look without giving everyone the same access. My team then built the tools to act on what they found, from choosing a sales market to approving a video edit.</p>
 <p class="by">Jordan Reynolds · Founding engineer and engineering lead</p>
 <a class="jump" href="#workflows">Follow the workflows <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></svg></a>
 </div>
@@ -74,12 +75,22 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 <div><h3>Company brain</h3><p>Company-level sources have their own shared index. Personal or HR-sensitive material is filtered before it reaches shared knowledge.</p></div>
 </div>
 <p class="note scope-note">These indexes support retrieval-augmented generation (RAG). Employees opt in to sources such as email, Slack, Zoom, calendars, and Podio. Connected sources give their AI agents more context without changing what those agents can access. Scheduled background passes, called dream cycles, help maintain the knowledge layer.</p>
+<figure class="story" id="zoom-demo" aria-labelledby="zoom-demo-title">
+<figcaption class="micro">Walkthrough 01 · Zoom to knowledge</figcaption><h3 id="zoom-demo-title">A recording becomes something an agent can find</h3>
+<ol class="story-fallback"><li><strong>Connect.</strong> An employee authorizes their own Zoom account. This is separate from company-wide connectors.</li><li><strong>Choose a source.</strong> An authorized user picks the recurring meeting, the destination brain, and the schedule.</li><li><strong>Process transcript.</strong> When a cloud recording has a transcript, the workflow checks it against the source rules before ingesting it.</li><li><strong>Retrieve.</strong> An agent can use that indexed context when a person asks a question, subject to that person’s permissions.</li></ol>
+<div class="story-ui" hidden><div class="story-steps" aria-label="Walkthrough steps"><button type="button" aria-pressed="true" data-explain="An employee authorizes their own Zoom account. This is separate from company-wide connectors."><span class="step-no">01</span>Connect</button><button type="button" aria-pressed="false" data-explain="An authorized user picks the recurring meeting, the destination brain, and the schedule."><span class="step-no">02</span>Choose a source</button><button type="button" aria-pressed="false" data-explain="When a cloud recording has a transcript, the workflow checks it against the source rules before ingesting it."><span class="step-no">03</span>Process transcript</button><button type="button" aria-pressed="false" data-explain="An agent can use that indexed context when a person asks a question, subject to that person’s permissions."><span class="step-no">04</span>Retrieve</button></div>
+<div class="story-detail"><p aria-live="polite">An employee authorizes their own Zoom account. This is separate from company-wide connectors.</p><button class="next-step" type="button">Next step <span aria-hidden="true">→</span></button></div></div></figure>
 </div></section>
 
 <section class="chapter" id="workflows">
 <p class="rail micro">02 <span>Workflows</span></p>
 <div><h2>From choosing a market to getting paid.</h2>
-<p class="copy">Market Picker is the first step, not the product. The system carries a lead from market research through outreach, a webinar, and an agreement without rebuilding the record at each handoff.</p>
+<p class="copy">Market Picker is the first step, not the product. The system carries a lead from market research through outreach, a webinar, and an agreement without rebuilding the record at each handoff. In the live Market Picker, users can switch between ranked lists and map views, change data layers, and inspect why a score is high, low, or missing.</p>
+<figure class="story" id="lead-demo" aria-labelledby="lead-demo-title">
+<figcaption class="micro">Walkthrough 02 · A lead, not seven records</figcaption><h3 id="lead-demo-title">Follow one fictional lead through the handoffs</h3>
+<ol class="story-fallback"><li><strong>Pick a market.</strong> A weighted score points to a market. Missing source data is marked instead of counted as a weak signal.</li><li><strong>Build and invite.</strong> The team builds a lead list and moves it into a campaign. The RSVP is linked to that person.</li><li><strong>Capture intent.</strong> In a webinar room the attendee can opt in, ask for more information, or opt out.</li><li><strong>Sign and collect.</strong> The tools support sending an agreement and passing a ready prospect to payment collection. Full rollout is ongoing.</li></ol>
+<div class="story-ui" hidden><div class="story-steps" aria-label="Walkthrough steps"><button type="button" aria-pressed="true" data-explain="A weighted score points to a market. Missing source data is marked instead of counted as a weak signal."><span class="step-no">01</span>Pick a market</button><button type="button" aria-pressed="false" data-explain="The team builds a lead list and moves it into a campaign. The RSVP is linked to that person."><span class="step-no">02</span>Build and invite</button><button type="button" aria-pressed="false" data-explain="In a webinar room the attendee can opt in, ask for more information, or opt out."><span class="step-no">03</span>Capture intent</button><button type="button" aria-pressed="false" data-explain="The tools support sending an agreement and passing a ready prospect to payment collection. Full rollout is ongoing."><span class="step-no">04</span>Sign and collect</button></div>
+<div class="story-detail"><p aria-live="polite">A weighted score points to a market. Missing source data is marked instead of counted as a weak signal.</p><button class="next-step" type="button">Next step <span aria-hidden="true">→</span></button></div></div></figure>
 <ol class="journey"><li><h3>Market research</h3><p>Collect and analyze market data, then use Market Picker to compare which markets to sell into.</p></li><li><h3>Lead lists</h3><p>Generate a lead list for the selected market.</p></li><li><h3>Email campaigns</h3><p>Bring that list directly into the campaign manager rather than re-entering it.</p></li><li><h3>Individual RSVPs</h3><p>Send invitations and tie each RSVP back to the individual lead.</p></li><li><h3>Webinar rooms</h3><p>Host the webinar in-house. The room tooling supports custom questions, pop-ups, and an AI assistant.</p></li><li><h3>Attendee intent</h3><p>Capture whether someone is ready to proceed, has questions, or wants to opt out.</p></li><li><h3>Contracts and payments</h3><p>For leads ready to proceed, the workflow can send the agreement for e-signature and connect that handoff to payment collection.</p></li></ol>
 <div class="standout copy"><strong>Three choices in the room</strong><div class="branches"><span>“I’m in”</span><span>“Have some questions”</span><span>“I’m out”</span></div></div>
 <p class="note scope-note">These are workflows the team has built or is rolling out. Webinar automation, individual lead replies, and full end-to-end rollout are ongoing; this isn’t a claim that every step runs unattended in production.</p>
@@ -112,6 +123,11 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 <li><h3>Use it on the next pass</h3><p>Those changes inform later drafts. The same feedback pattern applies to A-roll cut-downs and edits, campaign copy, and email marketing. A/B test results add another signal about which variants work.</p></li>
 </ol>
 <p class="note">The feedback loop uses human corrections to improve the workflow. That’s different from automatically retraining the underlying model.</p>
+<figure class="story" id="review-demo" aria-labelledby="review-demo-title">
+<figcaption class="micro">Walkthrough 03 · Feedback through a second pass</figcaption><h3 id="review-demo-title">See what changes after a reviewer intervenes</h3>
+<ol class="story-fallback"><li><strong>Draft.</strong> The assistant prepares a support reply from approved material and the selected persona.</li><li><strong>Review.</strong> A reviewer removes a promise the policy doesn’t support and adds a question that clarifies the case.</li><li><strong>Keep the correction.</strong> The workflow records the review as feedback, not just the final output.</li><li><strong>Apply.</strong> Later drafts can use that feedback. In A-roll review, the reviewer’s notes can also be passed into the next cut plan.</li></ol>
+<div class="story-ui" hidden><div class="story-steps" aria-label="Walkthrough steps"><button type="button" aria-pressed="true" data-explain="The assistant prepares a support reply from approved material and the selected persona."><span class="step-no">01</span>Draft</button><button type="button" aria-pressed="false" data-explain="A reviewer removes a promise the policy doesn’t support and adds a question that clarifies the case."><span class="step-no">02</span>Review</button><button type="button" aria-pressed="false" data-explain="The workflow records the review as feedback, not just the final output."><span class="step-no">03</span>Keep the correction</button><button type="button" aria-pressed="false" data-explain="Later drafts can use that feedback. In A-roll review, the reviewer’s notes can also be passed into the next cut plan."><span class="step-no">04</span>Apply</button></div>
+<div class="story-detail"><p aria-live="polite">The assistant prepares a support reply from approved material and the selected persona.</p><button class="next-step" type="button">Next step <span aria-hidden="true">→</span></button></div></div></figure>
 </div></section>
 
 <section class="chapter" id="impact">
@@ -119,7 +135,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 <div><h2>What else lives in the system.</h2>
 <p class="copy">These are separate applications and services, not just features on a single dashboard. The through line is what they replace: a duplicate entry, a missed follow-up, a separate queue, or a report someone has to rebuild.</p>
 <ul class="index"><li><h3>Academy and YouTube</h3><p>Separate content creation queues for Academy on Skool.com and for YouTube, with their own briefs, drafts, and review steps.</p></li><li><h3>Ad Traffic</h3><p>A separate application that automates Facebook ads operations.</p></li><li><h3>Client retention queue</h3><p>Brings together signals from support email and messages across departments so the team can see which accounts need attention.</p></li><li><h3>Website chatbots and drafting</h3><p>Approved-answer chatbots for client-facing sites, plus persona-based script and reply drafters with <a href="#feedback">human feedback</a>.</p></li><li><h3>Support queue</h3><p>An in-house replacement for the Zendesk support workflow. Vendor cutover and billing cessation aren’t claimed here.</p></li><li><h3>eSigner</h3><p>Built as a DocuSign replacement for agreements and signatures, and tied into the sales workflow.</p></li><li><h3>CodeRAG and Loopers</h3><p>CodeRAG gives coding agents searchable repository context. Loopers run and track recurring automation jobs.</p></li><li><h3>QuickBooks and Premiere</h3><p>We built MCP connectors so agents can work with QuickBooks and Adobe Premiere. Where standard integrations didn’t cover a workflow, we mapped external APIs to automate the missing steps.</p></li><li><h3>Reporting</h3><p>Finance, spending, and retention reports bring recurring analysis into the same workspace.</p></li></ul>
-<p class="note impact-measures">What I’d measure: time to build a lead list, time to signature, staff time per approved edit, and the number of clients the same team can serve. No quantified savings are claimed here.</p>
+<p class="note impact-measures">What I’d measure: time to build a lead list, time to signature, staff time per approved edit, and the number of clients the same team can serve. No quantified savings are claimed here.</p><a class="catalog-link" href="catalog.html">Explore the full application catalog →</a>
 </div></section>
 
 <section class="chapter" id="training">
@@ -130,5 +146,22 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 </div></section>
 </main>
 <footer class="wrap"><div class="foot"><span>Jordan Reynolds / 4OLIO4</span><span>Public case study · No internal screens, records, or source code.</span><a href="#top">Back to top ↑</a></div></footer>
-<script type="module">if(matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)').matches) import('./brain-motion-v1.js').catch(()=>{});</script>
+<script type="module">
+const motion=matchMedia('(prefers-reduced-motion: no-preference)');
+for (const figure of document.querySelectorAll('.story')) {
+ const ui=figure.querySelector('.story-ui'), fallback=figure.querySelector('.story-fallback'), buttons=[...figure.querySelectorAll('[data-explain]')];
+ const detail=figure.querySelector('.story-detail p'), next=figure.querySelector('.next-step');
+ let current=0, anim;
+ function select(i) {
+  current=i;
+  buttons.forEach((button,n)=>button.setAttribute('aria-pressed', String(i===n)));
+  detail.textContent=buttons[i].dataset.explain;
+  if(anim)anim.cancel();
+  if(motion.matches&&detail.animate)anim=detail.animate([{opacity:.42,transform:'translateX(6px)'},{opacity:1,transform:'translateX(0)'}],{duration:245,easing:'ease-out'});
+ }
+ buttons.forEach((button,i)=>button.addEventListener('click',()=>select(i)));
+ next.addEventListener('click',()=>select((current+1)%buttons.length));
+ fallback.hidden=true; ui.hidden=false;
+}
+if(matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)').matches) import('./brain-motion-v1.js').catch(()=>{});</script>
 </body></html>
