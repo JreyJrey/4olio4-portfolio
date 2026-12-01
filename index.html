@@ -26,11 +26,13 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 @media(max-width:630px){.mast{min-height:59px;gap:10px}.mast nav{gap:12px}.hero{grid-template-columns:1fr;gap:26px;padding:32px 0 12px}.hero h1{font-size:clamp(3.75rem,14vw,5.7rem);margin:17px 0 23px}.jump{margin-top:16px}.poster{max-width:440px}.facts{grid-template-columns:1fr 1fr;margin-top:18px}.facts div{padding:9px 9px}.facts div:nth-child(2){border:0}.facts div:last-child{grid-column:1/-1;padding-left:0;border-top:1px solid var(--line)}.facts dd{font-size:.83rem}.chapter{grid-template-columns:1fr;gap:9px}.rail span{display:inline;margin-left:6px}.pair{gap:16px}.demo-body{grid-template-columns:1fr}.map{padding:12px}.map svg{max-height:155px}.index li{grid-template-columns:1fr;gap:5px}.foot a{white-space:nowrap}}
 @media(max-width:365px){.pair{grid-template-columns:1fr}.mast nav{gap:8px}.mast nav a{font-size:.72rem}}
 @media print{.mast nav,.skip,.jump,.foot>a{display:none}body{background:white}.wrap{width:100%}.chapter{break-inside:avoid}.poster svg{max-height:270px}}
+.journey{margin:28px 0;padding:0;list-style:none;counter-reset:stages;border-top:1px solid var(--ink)}.journey li{display:grid;grid-template-columns:2rem minmax(125px,.85fr) minmax(0,1.7fr);gap:14px;padding:11px 0;align-items:baseline;border-bottom:1px solid var(--line);counter-increment:stages}.journey li:before{content:counter(stages,decimal-leading-zero);font:600 .73rem/1.5 var(--mono);color:var(--red)}.journey h3,.journey p{margin:0}.journey h3{font-size:1.2rem}.journey p{font-size:.88rem}.branches{display:flex;gap:6px 17px;flex-wrap:wrap;margin:12px 0 0;font-size:.86rem}.branches span{border-bottom:1px solid var(--ink);padding-bottom:2px}.scopes{grid-template-columns:repeat(3,minmax(0,1fr))}.figure-note{margin-bottom:0}.section-link{font-size:.85rem;font-weight:650}.impact-measures{margin-top:17px}.scope-note{max-width:70ch}
+@media(max-width:630px){.journey li{grid-template-columns:1.7rem minmax(0,1fr);gap:3px 8px}.journey li p{grid-column:2}.scopes{grid-template-columns:1fr;gap:4px}.scopes p{margin-bottom:8px}}
 </style>
 </head>
 <body id="top">
 <a href="#main" class="skip">Skip to the case study</a>
-<header class="mast wrap"><a class="brand" href="#top" aria-label="4OLIO4, back to top">4OL<span>IO</span>4</a><nav aria-label="Case study"><a href="#architecture">System</a><a href="#workflows">Workflows</a><a href="#impact">Impact</a></nav></header>
+<header class="mast wrap"><a class="brand" href="#top" aria-label="4OLIO4, back to top">4OL<span>IO</span>4</a><nav aria-label="Case study"><a href="#architecture">System</a><a href="#workflows">Workflows</a><a href="#impact">App index</a></nav></header>
 <main id="main" class="wrap">
 <div class="hero">
 <div>
@@ -38,7 +40,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 <h1>Company <span>Brain.</span></h1>
 <p class="dek">People were looking for answers across inboxes, chats, meetings, and business apps. I started Visual Brain to give them one place to look without giving everyone the same access.</p>
 <p class="by">Jordan Reynolds · Founding engineer and engineering lead</p>
-<a class="jump" href="#architecture">See how it works <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></svg></a>
+<a class="jump" href="#workflows">Follow the workflows <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></svg></a>
 </div>
 <figure class="poster">
 <svg viewBox="0 0 520 418" role="img" aria-labelledby="poster-title poster-desc">
@@ -64,7 +66,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 <dl class="facts">
 <div><dt class="micro">Started</dt><dd>January 2026 · solo build</dd></div>
 <div><dt class="micro">Team now</dt><dd>Four engineers</dd></div>
-<div><dt class="micro">Scope</dt><dd>Seven groups of internal applications</dd></div>
+<div><dt class="micro">Scope</dt><dd>Seven application groups, from sales to post-production</dd></div>
 </dl>
 
 <section class="chapter" id="architecture">
@@ -72,21 +74,21 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 <div><h2>One assistant. Different access.</h2>
 <p class="copy">I built Brain Assistant so staff could ask questions across their connected work sources. The backend checks what the signed-in person can access before retrieving data. The answer isn’t a way around those permissions.</p>
 <div class="standout copy">The hard part wasn’t the chat box. It was deciding what the assistant should be allowed to look up.</div>
-<div class="pair">
-<div><h3>Employee workspaces</h3><p>Staff can search the approved sources they connect. Personal activity doesn’t automatically become department knowledge.</p></div>
-<div><h3>Department workspaces</h3><p>Teams have shared knowledge spaces. Scheduled ingestion filters out material that doesn’t belong there, including personal and HR-sensitive information.</p></div>
+<div class="pair scopes">
+<div><h3>Employee brain</h3><p>Each employee can connect a Google Drive to their own searchable knowledge index.</p></div>
+<div><h3>Department brain</h3><p>Shared drives feed department-specific indexes. Access follows the department’s permissions.</p></div>
+<div><h3>Company brain</h3><p>Company-level sources have their own shared index. Personal or HR-sensitive material is filtered before it reaches shared knowledge.</p></div>
 </div>
-<p class="note">Connected sources include Gmail, Slack, Zoom, calendars, and Podio.</p>
+<p class="note scope-note">These indexes support retrieval-augmented generation (RAG). Other connected sources include Gmail, Slack, Zoom, calendars, and Podio. Scheduled background passes, called dream cycles, help maintain the knowledge layer.</p>
 </div></section>
 
 <section class="chapter" id="workflows">
 <p class="rail micro">02 <span>Workflows</span></p>
-<div><h2>From market research to a signed deal.</h2>
-<p class="copy">The business development team picked markets and answered leads one at a time. We linked the steps around that work so the team doesn’t have to start over at each handoff. Automated lead replies are part of the rollout, not a finished result.</p>
-<div class="pair">
-<div><h3>Sales and fulfillment</h3><ol><li>Compare markets in Market Picker.</li><li>Source and organize leads.</li><li>Prepare outreach and mail merge.</li><li>Send agreements for e-signature.</li><li>Hand off signed deals to payments.</li></ol></div>
-<div><h3>Content production</h3><ol><li>Turn topics into production briefs.</li><li>Prepare scripts and drafts for review.</li><li>Adapt the output for YouTube and Skool.</li></ol></div>
-</div>
+<div><h2>From choosing a market to getting paid.</h2>
+<p class="copy">Market Picker is the first step, not the product. The system carries a lead from market research through outreach, a webinar, and an agreement without rebuilding the record at each handoff.</p>
+<ol class="journey"><li><h3>Market research</h3><p>Collect and analyze market data, then use Market Picker to compare which markets to sell into.</p></li><li><h3>Lead lists</h3><p>Generate a lead list for the selected market.</p></li><li><h3>Email campaigns</h3><p>Bring that list directly into the campaign manager rather than re-entering it.</p></li><li><h3>Individual RSVPs</h3><p>Send invitations and tie each RSVP back to the individual lead.</p></li><li><h3>Webinar rooms</h3><p>Host the webinar in-house. The room tooling supports custom questions, pop-ups, and an AI assistant.</p></li><li><h3>Attendee intent</h3><p>Capture whether someone is ready to proceed, has questions, or wants to opt out.</p></li><li><h3>Contracts and payments</h3><p>For leads ready to proceed, the workflow can send the agreement for e-signature and connect that handoff to payment collection.</p></li></ol>
+<div class="standout copy"><strong>Three choices in the room</strong><div class="branches"><span>“I’m in”</span><span>“Have some questions”</span><span>“I’m out”</span></div></div>
+<p class="note scope-note">These are workflows the team has built or is rolling out. Webinar automation, individual lead replies, and full end-to-end rollout are ongoing; this isn’t a claim that every step runs unattended in production.</p>
 <figure class="demo"><div class="demo-frame">
 <div class="demo-head"><strong>Market Picker</strong><span class="micro">Fictional data</span></div>
 <div class="demo-body">
@@ -98,24 +100,27 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 </div></div><figcaption>Fig. 02. An incomplete record isn’t a low score. The app shows which markets need more research rather than ranking them as poor prospects. Mockup, not a production screenshot.</figcaption></figure>
 </div></section>
 
+<section class="chapter" id="production">
+<p class="rail micro">03 <span>Post-production</span></p>
+<div><h2>From raw footage to a checked edit.</h2>
+<p class="copy">Another part of the system coordinates the handoff between the people sending footage and the editors who have to turn it into a finished piece.</p>
+<ol class="journey"><li><h3>Upload and qualify</h3><p>The video uploader sorts incoming submissions automatically and checks them against intake requirements.</p></li><li><h3>Prepare the A-roll</h3><p>Cut down the primary footage before handing it to the editor.</p></li><li><h3>Assign the edit</h3><p>Route work into the editor assignment queue so it has a clear owner.</p></li><li><h3>Check the cut</h3><p>Run editor quality checks before the work moves on.</p></li></ol>
+<p class="note scope-note">What this replaces: manually sorting uploads, chasing missing requirements, assigning work in separate threads, and checking edits in a separate queue.</p>
+</div></section>
+
 <section class="chapter" id="impact">
-<p class="rail micro">03 <span>Business impact</span></p>
-<div><h2>What the tools replace.</h2>
-<p class="copy">The goal is to serve more clients without adding manual work at the same rate. That means removing duplicate steps, not just adding another app.</p>
-<ul class="index">
-<li><h3>Sales and collections</h3><p>Replace spreadsheet research, one-off outreach, and chasing PDF signatures. Track time to prepare a lead list and time to signature.</p></li>
-<li><h3>Client success</h3><p>Replace searching across disconnected records for the same answer. Track response time and follow-ups that still need human handling.</p></li>
-<li><h3>Content and marketing</h3><p>Bring briefs, drafts, and reviews into one workflow. We also built Meta ads automation. Track staff time per approved asset.</p></li>
-<li><h3>Finance</h3><p>Replace repetitive report assembly and leave more time to investigate exceptions. Track preparation time per reporting cycle.</p></li>
-</ul>
-<p class="note">These are measures to track, not claims of quantified savings.</p>
+<p class="rail micro">04 <span>Application index</span></p>
+<div><h2>What else lives in the system.</h2>
+<p class="copy">These are separate applications and services, not just features on a single dashboard. The through line is what they replace: a duplicate entry, a missed follow-up, a separate queue, or a report someone has to rebuild.</p>
+<ul class="index"><li><h3>Academy and YouTube</h3><p>Separate content creation queues for Academy on Skool.com and for YouTube, with their own briefs, drafts, and review steps.</p></li><li><h3>Ad Traffic</h3><p>A separate application that automates Facebook ads operations.</p></li><li><h3>Client retention queue</h3><p>Brings together signals from support email and messages across departments so the team can see which accounts need attention.</p></li><li><h3>Support queue</h3><p>An in-house replacement for the Zendesk support workflow. Vendor cutover and billing cessation aren’t claimed here.</p></li><li><h3>eSigner</h3><p>Built as a DocuSign replacement for agreements and signatures, and tied into the sales workflow.</p></li><li><h3>CodeRAG and Loopers</h3><p>CodeRAG gives coding agents searchable repository context. Loopers run and track recurring automation jobs.</p></li><li><h3>Reporting</h3><p>Finance, spending, and retention reports bring recurring analysis into the same workspace.</p></li></ul>
+<p class="note impact-measures">What I’d measure: time to build a lead list, time to signature, staff time per approved edit, and the number of clients the same team can serve. No quantified savings are claimed here.</p>
 </div></section>
 
 <section class="chapter" id="training">
-<p class="rail micro">04 <span>Teaching</span></p>
+<p class="rail micro">05 <span>Teaching</span></p>
 <div><h2>One workshop, one real workflow.</h2>
 <p class="copy">I’ve led small AI workshops for clients. I start with a job somebody already does every week and build alongside the person who does it. The goal is to leave them with something they can run and check without me.</p>
-<p class="note">In development: webinar automation rooms. Planned: client avatars and personalized content tooling. Target scale has not been validated.</p>
+<p class="note">Next: client avatars and personalized content tooling. Target scale has not been validated.</p>
 </div></section>
 </main>
 <footer class="wrap"><div class="foot"><span>Jordan Reynolds / 4OLIO4</span><span>Public case study · No internal screens, records, or source code.</span><a href="#top">Back to top ↑</a></div></footer>
